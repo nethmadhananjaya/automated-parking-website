@@ -1,36 +1,109 @@
 # Automated Parking System
 
-A web application for City Center Parking, built with PHP and MySQL. Users can browse parking packages, reserve slots and record how they will pay.
+A web-based parking management application developed for City Center Parking using PHP and MySQL. Users can browse available parking packages, reserve parking slots, select payment methods, and view their payment history.
 
 ## Features
 
-- User registration and login with hashed passwords
-- Slot booking with seven parking system packages (Rs. 200 per slot per hour)
-- Payment method selection (cash or card at counter) and payment history
-- Contact and feedback forms
-- CSRF tokens, prepared statements and escaped output
+- User registration and login with securely hashed passwords.
+- Parking slot booking with seven available parking packages.
+- Parking rate of Rs. 200 per slot per hour.
+- Payment method selection (Cash or Card at the Counter).
+- Payment history management.
+- Contact and feedback forms.
+- CSRF token protection.
+- Secure database operations using prepared statements.
+- Output escaping to help prevent cross-site scripting (XSS).
 
-## Tech stack
+## Technology Stack
 
-PHP 8.0+, MySQL/MariaDB, HTML, CSS, JavaScript, Swiper and Font Awesome (loaded from CDNs).
+- **Backend:** PHP 8.0+
+- **Database:** MySQL / MariaDB
+- **Frontend:** HTML, CSS, JavaScript
+- **Libraries:** Swiper.js and Font Awesome (loaded via CDNs).
+- **Local Development Environment:** WAMP Server / XAMPP
 
-## Run locally (XAMPP)
+## Installation and Setup
 
-1. Clone this repository into `htdocs`.
-2. Start Apache and MySQL.
-3. Import `database.sql` in phpMyAdmin.
-   **Warning:** the script drops any existing `parking_db` database first.
-4. Check the database credentials in `config.php` (default: `root` with no password, for local use only).
-5. Open the application in your browser: `http://localhost/automated-parking-system/`.
-
-
-
-## Run Locally (WAMP)
+### Run Locally Using WAMP Server
 
 1. Clone this repository into the WAMP `www` directory (usually `C:\wamp64\www`).
-2. Start WAMP Server and make sure the Apache and MySQL services are running (WAMP icon should be green).
-3. Open phpMyAdmin at `http://localhost/phpmyadmin/`.
-4. Import `database.sql` into phpMyAdmin.
-   **Warning:** The SQL script drops any existing `parking_db` database before creating a new one. Back up existing data before importing.
-5. Check the database credentials in `config.php` (default: `root` with no password for a standard local WAMP installation).
-6. Open the application in your browser: `http://localhost/automated-parking-system/`
+
+2. Start WAMP Server and make sure both Apache and MySQL services are running. The WAMP Server icon should turn green.
+
+3. Open phpMyAdmin in your browser:
+
+   `http://localhost/phpmyadmin/`
+
+4. Import the `database.sql` file into phpMyAdmin.
+
+   **Warning:** The SQL script drops any existing `parking_db` database before creating a new one. Back up any existing database before importing.
+
+5. Open `config.php` and check the database connection settings.
+
+   Default local configuration:
+   - Host: `localhost`
+   - Username: `root`
+   - Password: Empty (no password)
+   - Database: `parking_db`
+
+6. Open the application in your browser:
+
+   `http://localhost/automated-parking-system/`
+
+### Run Locally Using XAMPP
+
+1. Clone this repository into the XAMPP `htdocs` directory (usually `C:\xampp\htdocs`).
+
+2. Open the XAMPP Control Panel and start Apache and MySQL.
+
+3. Open phpMyAdmin:
+
+   `http://localhost/phpmyadmin/`
+
+4. Import the `database.sql` file into phpMyAdmin.
+
+   **Warning:** The SQL script drops any existing `parking_db` database before creating a new one. Back up any existing database before importing.
+
+5. Check the database credentials in `config.php`.
+
+   Default local configuration:
+   - Host: `localhost`
+   - Username: `root`
+   - Password: Empty (no password)
+   - Database: `parking_db`
+
+6. Open the application in your browser:
+
+   `http://localhost/automated-parking-system/`
+
+## Project Structure
+
+```text
+automated-parking-system/
+│
+├── config.php
+├── database.sql
+├── index.php
+├── assets/
+├── css/
+├── js/
+└── README.md
+```
+
+*Note: The actual project structure may vary depending on the repository files.*
+
+## Database
+
+The application uses a MySQL database named `parking_db`. The database structure and initial setup are provided in `database.sql`.
+
+## Security Notes
+
+- Passwords are stored using secure password hashing.
+- Prepared statements are used to help prevent SQL injection.
+- CSRF tokens help protect against cross-site request forgery.
+- User-provided output is escaped to reduce XSS risks.
+- Default database credentials are intended for local development only.
+
+## Author
+
+Developed as a PHP and MySQL web application project.
