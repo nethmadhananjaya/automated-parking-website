@@ -107,3 +107,5 @@ The application uses a MySQL database named `parking_db`. The database structure
 ## Author
 
 Developed as a PHP and MySQL web application project.
+
+## Watch Automated Parking Website Screen Recording.mp4
