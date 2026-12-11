@@ -21,7 +21,7 @@ PHP 8.0+, MySQL/MariaDB, HTML, CSS, JavaScript, Swiper and Font Awesome (loaded 
 3. Import `database.sql` in phpMyAdmin.
    **Warning:** the script drops any existing `parking_db` database first.
 4. Check the database credentials in `config.php` (default: `root` with no password, for local use only).
-5. Open `http://localhost/automated-parking-system/`.
+5. Open the application in your browser: `http://localhost/automated-parking-system/`.
 
 
 
