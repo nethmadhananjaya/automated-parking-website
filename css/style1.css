@@ -1,0 +1,66 @@
+/*IT21220388 - feedback*/
+#title{
+    padding-top:20px;
+  }
+  #title, #description {
+    text-align:center;
+  }
+  #survey-form {
+    border: 2px solid black;
+    margin-top:30px;
+    margin-bottom:30px;
+    margin-right:415px;
+    margin-left:415px;
+    border-radius:10px;
+    padding:40px;
+    padding-left:50px;
+    font-size:15px;
+    font-weight:bold;
+    color:#333;
+    text-align: left;
+  }
+  
+  #suggestions {
+    margin-top: 15px;
+    margin-bottom: 5px;
+  }
+
+  /*contact*/
+  #contact-form {
+  
+  border: 2px solid #333;
+    margin-top:30px;
+    margin-bottom:30px;
+    margin-right:400px;
+    margin-left:400px;
+    border-radius:10px;
+    padding:40px;
+    padding-left:50px;
+    font-size:15px;
+    font-weight:bold;
+    color: #333;
+    text-align: left;
+  }
+  
+  #contactBox {
+    text-align: center;
+    border-top: 2px solid grey;
+    margin-top: 20px;
+  }
+  
+  .submit {
+    background-color: #DC143C;
+    border: none;
+    color: white;
+    position: center;
+    padding: 7px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 10px;
+    margin: 5px 1px;
+    cursor: pointer;
+    }
+  
+/*end of feedback and contact*/
+

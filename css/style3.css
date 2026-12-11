@@ -1,0 +1,19 @@
+
+.register-form{/*3*/
+    background-color: white;
+    width: 500px;
+    padding: 10px;
+    
+  }
+.submitBtn { /*4*/
+    background-color: #2980B9;
+  }
+  
+.login{ /*3*/
+    background-color: white;
+    width: 400px;
+    padding:80px
+  }
+  
+
+
