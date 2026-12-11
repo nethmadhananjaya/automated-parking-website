@@ -25,7 +25,7 @@ PHP 8.0+, MySQL/MariaDB, HTML, CSS, JavaScript, Swiper and Font Awesome (loaded 
 
 
 
-## Run Locally (WAMP Server)
+## Run Locally (WAMP)
 
 1. Clone this repository into the WAMP `www` directory (usually `C:\wamp64\www`).
 2. Start WAMP Server and make sure the Apache and MySQL services are running (WAMP icon should be green).
